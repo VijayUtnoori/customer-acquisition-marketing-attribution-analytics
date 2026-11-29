@@ -22,7 +22,7 @@ How can a retail and B2B wholesale business improve revenue target achievement a
 
 8. **Inventory Distribution:** How is inventory distributed across products and categories, and which products have the highest and lowest stock levels?
 
-9. **Shipping Efficiency:** Which months and customer regions experience the longest delivery delays?
+9. **Shipping Efficiency:** Which customer regions experience the longest delivery delays?
 
 10. **Revenue and Profitability Trends:** How do monthly revenue, gross profit, and gross profit margins change over time, and how does actual revenue compare with sales targets?
 
