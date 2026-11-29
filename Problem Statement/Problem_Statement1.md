@@ -16,13 +16,13 @@ How can a retail and B2B wholesale business improve revenue target achievement a
 
 5. **Marketing Spending Efficiency:** Which marketing channels generate the highest click-through rates relative to their advertising spend?
 
-6. **Promoted Product Performance:** How do promoted products perform in terms of sales revenue and gross profit across product categories and customer regions?
+6. **Promoted Product Performance:** How do promoted products perform in terms of sales revenue and gross profit across product categories?
 
 7. **Inventory vs Sales Demand:** Which products have high sales demand relative to their available inventory levels?
 
 8. **Inventory Distribution:** How is inventory distributed across products and categories, and which products have the highest and lowest stock levels?
 
-9. **Shipping Efficiency:** Which months and customer regions experience the longest order processing, shipping, and delivery times?
+9. **Shipping Efficiency:** Which months and customer regions experience the longest delivery delays?
 
 10. **Revenue and Profitability Trends:** How do monthly revenue, gross profit, and gross profit margins change over time, and how does actual revenue compare with sales targets?
 
