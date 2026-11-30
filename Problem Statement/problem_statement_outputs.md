@@ -135,6 +135,23 @@ Q7) Inventory Distribution: How is inventory distributed across products and cat
 Mens M021 holds the highest stock (313.83 units), several apparel items have zero stock (showing top 15 of 60 products).
 
 
+**Questions:**
+Q8) Shipping Efficiency: Which customer regions experience the longest delivery delays?
+
+**Output:**
+| total_orders | region | avg_warehouse_processing_days | avg_purchase_to_doorstep_days | avg_on_the_way_days | max_delivery_days |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 25 | Europe | 3.28 | 9.52 | 6.24 | 14 |
+| 10 | Latin America | 2.90 | 9.10 | 6.20 | 11 |
+| 13 | Asia Pacific | 2.15 | 8.54 | 6.38 | 13 |
+| 10 | Middle East | 2.80 | 7.60 | 4.80 | 12 |
+| 10 | North America | 2.40 | 7.40 | 5.00 | 13 |
+
+**Key insights:**
+Europe faces the longest delivery delays with an average of 9.52 days from purchase to doorstep and a 14-day max, while North America is fastest at 7.40 days.
+```[cite: 10]
+
+
 
 
 
