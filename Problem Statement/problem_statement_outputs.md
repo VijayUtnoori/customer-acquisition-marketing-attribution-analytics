@@ -26,3 +26,23 @@ Q2) Customer Profitability: Which customers contribute the most and least to ove
 Summit Commerce generates the highest sales and gross profit, while Evergreen Supply contributes the least across both metrics.
 
 $$\text{Gross Profit} = \text{Quantity} \times \text{Unit Cost}$$
+
+
+**Questions:**
+Q4) Marketing Spending Efficiency: Which marketing channels generate the highest click-through rates relative to their advertising spend?
+
+**Output:**
+| campaign_name | channel | total_spending | avg_ctr |
+| :--- | :--- | :--- | :--- |
+| Black Friday | Paid Search | 28065.30 | 3.933 |
+| Back to School | Display | 9209.84 | 3.904 |
+| Spring Launch | Email | 7625.36 | 3.097 |
+| Summer Sale | Social | 14607.66 | 3.082 |
+| New Year Clearance | Email | 7188.62 | 2.997 |
+| Spring Launch 2026 | Social | 12143.87 | 2.967 |
+
+**Key insights:**
+Paid Search delivers the highest average CTR (3.933) with heavy spend, while the Social channel (Spring Launch 2026) records the lowest average CTR (2.967) despite high spending.
+
+
+
