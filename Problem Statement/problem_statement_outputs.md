@@ -29,6 +29,37 @@ $$\text{Gross Profit} = \text{Quantity} \times \text{Unit Cost}$$
 
 
 **Questions:**
+Q3) Discount Impact: How do different discount levels affect revenue and gross profit across product categories and customer regions?
+
+**Output:**
+| region | category | total_revenue | gross_profit | discount_cat |
+| :--- | :--- | :--- | :--- | :--- |
+| Asia Pacific | apparel | 3362.40 | 1513.10 | 0% discount |
+| Asia Pacific | apparel | 782.76 | 320.94 | 10% discount |
+| Asia Pacific | apparel | 6070.58 | 2277.92 | 5% discount |
+| Europe | apparel | 23024.61 | 8995.79 | 0% discount |
+| Europe | apparel | 4938.78 | 2024.88 | 15% discount |
+| Europe | apparel | 5450.70 | 1580.70 | 5% discount |
+| Latin America | apparel | 5011.12 | 1949.04 | 0% discount |
+| Latin America | apparel | 659.47 | 296.76 | 10% discount |
+| Latin America | apparel | 2961.52 | 1205.60 | 5% discount |
+| Middle East | apparel | 18372.48 | 7512.46 | 0% discount |
+| Middle East | apparel | 1231.44 | 438.88 | 10% discount |
+| North America | apparel | 14416.57 | 4539.45 | 0% discount |
+| North America | apparel | 8030.96 | 3264.66 | 15% discount |
+| North America | apparel | 5275.76 | 2163.04 | 5% discount |
+| Asia Pacific | beauty | 13689.03 | 5181.49 | 0% discount |
+| Asia Pacific | beauty | 703.20 | 260.19 | 15% discount |
+| Asia Pacific | beauty | 9581.70 | 3516.74 | 5% discount |
+| Europe | beauty | 23228.30 | 8913.17 | 0% discount |
+| Europe | beauty | 2360.10 | 891.30 | 10% discount |
+| Europe | beauty | 5822.12 | 2086.32 | 15% discount |
+
+**Key insights:**
+0% discount orders drive the highest total revenue and gross profit across almost all regions and categories (showing top 20 of 95 records).
+
+
+**Questions:**
 Q4) Marketing Spending Efficiency: Which marketing channels generate the highest click-through rates relative to their advertising spend?
 
 **Output:**
