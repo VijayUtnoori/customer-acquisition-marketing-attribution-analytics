@@ -6,11 +6,11 @@ How can a retail and B2B wholesale business improve revenue target achievement a
 
 ## Final 9 Business Questions
 
-1. **Campaign Performance:** Which marketing campaigns perform best and worst in terms of spending, clicks, and associated sales trends over time?
+1. **Campaign Performance:** Which marketing campaigns perform best and worst in terms of less spending, high clicks, and impressions trends over the month?
 
 2. **Customer Profitability:** Which customers contribute the most and least to overall gross profit?
 
-3. **Discount Impact:** How do different discount levels affect revenue and gross profit across product categories and customer regions?
+3. **Discount Impact:** How do different discount levels affect revenue and gross profit across product categories
 
 4. **Marketing Spending Efficiency:** Which marketing channels generate the highest click-through rates relative to their advertising spend?
 
