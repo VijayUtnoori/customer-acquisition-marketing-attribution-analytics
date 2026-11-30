@@ -109,5 +109,32 @@ Q6) Inventory vs Sales Demand: Which products have high sales demand relative to
 Kitchen M006 leads with the highest demand-to-stock ratio at 25.00%, and only 22 out of 60 products have available inventory records while the remaining 38 are null.
 
 
+**Questions:**
+Q7) Inventory Distribution: How is inventory distributed across products and categories, and which products have the highest and lowest stock levels?
+
+**Output:**
+| product_name | category | avg_stock_units | category_total_stock | pct_of_total_inventory | stock_status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Mens M021 | apparel | 313.83 | 1487.00 | 5.09 | Highest Stock |
+| Womens M022 | apparel | 282.92 | 1487.00 | 4.59 | Standard |
+| Kids M005 | apparel | 273.50 | 1487.00 | 4.44 | Standard |
+| Kids M023 | apparel | 223.83 | 1487.00 | 3.63 | Standard |
+| Womens M004 | apparel | 205.42 | 1487.00 | 3.33 | Standard |
+| Mens M003 | apparel | 187.50 | 1487.00 | 3.04 | Standard |
+| Mens M039 | apparel | 0.00 | 1487.00 | 0.00 | Lowest Stock |
+| Womens M040 | apparel | 0.00 | 1487.00 | 0.00 | Lowest Stock |
+| Kids M041 | apparel | 0.00 | 1487.00 | 0.00 | Lowest Stock |
+| Mens M057 | apparel | 0.00 | 1487.00 | 0.00 | Lowest Stock |
+| Womens M058 | apparel | 0.00 | 1487.00 | 0.00 | Lowest Stock |
+| Kids M059 | apparel | 0.00 | 1487.00 | 0.00 | Lowest Stock |
+| Makeup M013 | beauty | 276.83 | 810.67 | 4.49 | Standard |
+| Skincare M012 | beauty | 270.17 | 810.67 | 4.39 | Standard |
+| Fragrance M... | beauty | 263.67 | 810.67 | 4.28 | Standard |
+
+**Key insights:**
+Mens M021 holds the highest stock (313.83 units), several apparel items have zero stock (showing top 15 of 60 products).
+
+
+
 
 
