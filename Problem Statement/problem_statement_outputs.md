@@ -45,4 +45,36 @@ Q4) Marketing Spending Efficiency: Which marketing channels generate the highest
 Paid Search delivers the highest average CTR (3.933) with heavy spend, while the Social channel (Spring Launch 2026) records the lowest average CTR (2.967) despite high spending.
 
 
+**Questions:**
+Q5) Promoted Product Performance: How do promoted products perform in terms of sales revenue and gross profit across product categories?
+
+**Output:**
+| promoted_products | product_name | category | total_sales | groos_profit |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | Laptops M001 | electronics | 3092.60 | 1100.07 |
+| 3 | Phones M018 | electronics | 16848.54 | 6333.87 |
+| 9 | Furniture M0... | home | 2874.60 | 1153.01 |
+| 10 | Decor M008 | home | 0.00 | 0.00 |
+| 11 | Fitness M009 | sports | 0.00 | 0.00 |
+| 13 | Team M011 | sports | 1531.20 | 523.59 |
+| 14 | Skincare M0... | beauty | 22173.00 | 8842.55 |
+| 18 | Safety M016 | industrial | 6923.52 | 2192.48 |
+| 20 | Audio M020 | electronics | 21824.10 | 8133.11 |
+| 21 | Mens M021 | apparel | 10700.69 | 4156.80 |
+| 29 | Team M029 | sports | 2133.12 | 618.60 |
+| 34 | Safety M034 | industrial | 4578.35 | 1589.36 |
+| 41 | Kids M041 | apparel | 1588.44 | 587.72 |
+| 42 | Kitchen M042 | home | 1778.70 | 756.32 |
+| 44 | Decor M044 | home | 8384.32 | 3293.90 |
+| 45 | Fitness M045 | sports | 8193.83 | 2665.46 |
+| 49 | Makeup M049 | beauty | 5156.80 | 2179.90 |
+| 50 | Fragrance M... | beauty | 11620.06 | 3834.56 |
+| 53 | Fasteners M... | industrial | 2091.60 | 920.29 |
+| 57 | Mens M057 | apparel | 3030.64 | 1000.08 |
+
+**Key insights:**
+Electronics and beauty drive the highest promoted sales and gross profit—led by Skincare M0... and Audio M020—while Decor M008 and Fitness M009 generated zero sales.
+
+
+
 
