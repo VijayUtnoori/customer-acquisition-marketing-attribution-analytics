@@ -76,5 +76,38 @@ Q5) Promoted Product Performance: How do promoted products perform in terms of s
 Electronics and beauty drive the highest promoted sales and gross profit—led by Skincare M0... and Audio M020—while Decor M008 and Fitness M009 generated zero sales.
 
 
+**Questions:**
+Q6) Inventory vs Sales Demand: Which products have high sales demand relative to their available inventory levels?
+
+**Output:**
+| product_key | product_name | total_sales | total_unit_sold | avg_available_units | demand_to_stock_pct |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 8 | Kitchen M006 | 5694.84 | 54 | 216 | 25.00 |
+| 4 | Audio M002 | 21406.44 | 33 | 276 | 11.96 |
+| 6 | Womens M0... | 15103.88 | 22 | 205 | 10.73 |
+| 3 | Phones M018 | 16848.54 | 27 | 263 | 10.27 |
+| 20 | Audio M020 | 21824.10 | 30 | 298 | 10.07 |
+| 14 | Skincare M0... | 22173.00 | 25 | 270 | 9.26 |
+| 15 | Makeup M013 | 8433.84 | 24 | 276 | 8.70 |
+| 13 | Team M011 | 1531.20 | 20 | 244 | 8.20 |
+| 24 | Kitchen M024 | 13486.40 | 20 | 263 | 7.60 |
+| 16 | Fragrance M... | 2861.10 | 18 | 263 | 6.84 |
+| 22 | Womens M0... | 3860.23 | 19 | 282 | 6.74 |
+| 19 | Fasteners M... | 7633.80 | 18 | 283 | 6.36 |
+| 17 | Tools M015 | 6997.21 | 11 | 223 | 4.93 |
+| 1 | Laptops M001 | 3092.60 | 14 | 286 | 4.90 |
+| 21 | Mens M021 | 10700.69 | 13 | 313 | 4.15 |
+| 18 | Safety M016 | 6923.52 | 12 | 295 | 4.07 |
+| 23 | Kids M023 | 5255.28 | 9 | 223 | 4.04 |
+| 9 | Furniture M0... | 2874.60 | 9 | 267 | 3.37 |
+| 12 | Outdoor M010 | 7187.58 | 9 | 268 | 3.36 |
+| 2 | Laptops M019 | 4864.72 | 7 | 233 | 3.00 |
+| 7 | Kids M005 | 782.76 | 3 | 273 | 1.10 |
+| 5 | Mens M003 | 825.10 | 2 | 187 | 1.07 |
+
+**Key insights:**
+Kitchen M006 leads with the highest demand-to-stock ratio at 25.00%, and only 22 out of 60 products have available inventory records while the remaining 38 are null.
+
+
 
 
