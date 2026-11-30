@@ -1,12 +1,12 @@
 USE MarketingCustomerAnalytics
---Q1)Campaign Performance: Which marketing campaigns perform best and worst in terms of spending, clicks, and associated sales trends over time?
+--Q1)Campaign Performance: Which marketing campaigns perform best and worst in terms of less spending,but high clicks and impressions trends over month?
 SELECT * FROM fact_compaign_spending;
 WITH performance_analysis AS(
 SELECT
 	C.campaign_name,
 	ROUND(SUM(spend),2) AS total_spending,
-	DATEPART(YEAR, date) AS order_year,
-	DATEPART(MONTH,date) AS order_month,
+	DATEPART(YEAR, date) AS c_year,
+	DATEPART(MONTH,date) AS c_month,
 	SUM(clicks) AS total_clicks,
 	SUM(impressions) AS total_impressions,
 	ROUND(CAST(SUM(clicks) AS FLOAT)/CAST(SUM(impressions) AS FLOAT) *100,2) AS CTR
@@ -14,16 +14,38 @@ FROM fact_compaign_spending S
 LEFT JOIN dim_compaign C
 ON S.compaign_key=C.compaign_key
 GROUP BY C.campaign_name,DATEPART(YEAR,date),DATEPART(MONTH,date)
-ORDER BY DATEPART(YEAR,date),DATEPART(MONTH,date)
-)
+),Campaign_ranking AS(
+SELECT * FROM(
 SELECT 
-MIN(CTR) AS wrost
+	c_year,
+    c_month,
+	campaign_name,
+	total_spending,
+	total_clicks,
+	CTR,
+	total_impressions,
+	ROUND(total_clicks+total_impressions*CTR/total_spending,2) AS efficiency_score,
+	RANK() OVER(ORDER BY ROUND(total_clicks+total_impressions*CTR/total_spending,2) DESC) AS best,
+	RANK() OVER(ORDER BY ROUND(total_clicks+total_impressions*CTR/total_spending,2) ASC) AS worst,
+	CASE WHEN RANK() OVER(ORDER BY ROUND(total_clicks+total_impressions*CTR/total_spending,2) DESC)=1 THEN 'Best Campaign'
+	ELSE 'Worst Campaign' END AS status
 FROM performance_analysis
-GROUP BY order_year 
+)t
+WHERE best=1 OR worst=1)
+SELECT
+	c_year,
+    c_month,
+	campaign_name,
+	total_spending,
+	total_clicks,
+	CTR,
+	total_impressions,
+	efficiency_score,
+	status
+FROM Campaign_ranking
 
---Q2) PENDING
 
---3Q-Customer Profitability: Which customers contribute the most and least to overall gross profit?
+--2Q)-Customer Profitability: Which customers contribute the most and least to overall gross profit?
 WITH overall_summary AS(
 SELECT
 	C.customer_id,
@@ -49,7 +71,7 @@ Total_sales
 FROM window_fuction
 WHERE most_profitable_customer=1 OR least_profitable_customer=1
 
---4)Discount Impact: How do different discount levels affect revenue and gross profit across product categories and customer regions?
+--3Q)Discount Impact: How do different discount levels affect revenue and gross profit across product categories and customer regions?
 WITH over_view AS (
 SELECT
 	C.region,
@@ -76,8 +98,9 @@ SELECT
 	discount_cat
 FROM over_view
 GROUP BY region,category,discount_cat
+ORDER BY region,category 
 
---Q5)Marketing Spending Efficiency: Which marketing channels generate the highest click-through rates relative to their advertising spend?
+--Q4)Marketing Spending Efficiency: Which marketing channels generate the highest click-through rates relative to their advertising spend?
 WITH over_view AS(
 SELECT 
 	C.campaign_name,
@@ -98,8 +121,7 @@ FROM over_view
 GROUP BY campaign_name,channel
 ORDER BY avg_ctr DESC
 
---Q6)Promoted Product Performance: How do promoted products perform in terms of sales revenue and gross profit across product categories?
-
+--Q5)Promoted Product Performance: How do promoted products perform in terms of sales revenue and gross profit across product categories?
 
 WITH promotion_coverage AS(
 SELECT 
@@ -122,13 +144,14 @@ SELECT
 	promoted_products,
 	product_name,
 	category,
-	ROUND(COALESCE(SUM(sales),0),2) AS total_sales,
+	ROUND(COALESCE(SUM(sales),0),2) AS total_sales,--Prevent nulls
 	ROUND(COALESCE(SUM(groos_profit),0),2) AS groos_profit
 FROM over_view
 GROUP BY promoted_products,product_name,category
 
----Q7)Inventory vs Sales Demand: Which products have high sales demand relative to their available inventory levels?
+---Q6)Inventory vs Sales Demand: Which products have high sales demand relative to their available inventory levels?
 
+--reduced the fact_inventory level grain
 WITH Average_Monthly_Stock AS(
 SELECT
 product_key AS unique_product_key,
@@ -143,13 +166,14 @@ SELECT
 FROM fact_sales
 GROUP BY product_key
 )
+--join above tables
 SELECT
-P.product_key,
-P.product_name,
-total_sales,
-total_unit_sold,
-avg_available_units,
-ROUND(((total_unit_sold*1.0)/ROUND(NULLIF(avg_available_units,0),2))*100,2) AS demand_to_stock_pct
+	P.product_key,
+	P.product_name,
+	total_sales,
+	total_unit_sold,
+	avg_available_units,
+	ROUND(((total_unit_sold*1.0)/ROUND(NULLIF(avg_available_units,0),2))*100,2) AS demand_to_stock_pct
 FROM product_sales S
 LEFT JOIN dim_products P
 ON S.product_key=P.product_key
@@ -159,7 +183,7 @@ WHERE P.product_name IS NOT NULL AND P.product_key IS NOT NULL
 ORDER BY demand_to_stock_pct DESC
 
 
---Q8)Inventory Distribution: How is inventory distributed across products and categories, and which products have the highest and lowest stock levels?
+--Q7)Inventory Distribution: How is inventory distributed across products and categories, and which products have the highest and lowest stock levels?
 WITH Inventory_Levels AS (
     SELECT
         product_key,
@@ -196,7 +220,7 @@ SELECT
 FROM Product_Distribution
 ORDER BY category, avg_stock_units DESC;
 
---Q9)Shipping Efficiency: Which customer regions experience the longest delivery delays?
+--Q8)Shipping Efficiency: Which customer regions experience the longest delivery delays?
 --order process level grain
 WITH order_level AS(
 SELECT
@@ -231,10 +255,10 @@ FROM date_summary
 GROUP BY region 
 ORDER BY avg_purchase_to_doorstep_days DESC
 
---Q10)Revenue and Profitability Trends: How do monthly revenue, gross profit, and gross profit margins change over time, and how does actual revenue compare with sales targets?
+--Q9)Revenue and Profitability Trends: How do monthly revenue, gross profit, and gross profit margins change over time, and how does actual revenue compare with sales targets?
 
 WITH monthly_analysis AS(
---MONTH LEVEL GRAIN
+--MONTH and year LEVEL GRAIN
 SELECT 
 YEAR(order_date) AS order_year,
 MONTH(order_date) AS order_month,
@@ -269,12 +293,4 @@ ROUND(Target_Attainment,2) AS Target_Attainment,
 LAG(total_revenue,1) OVER(ORDER BY order_year,order_month) AS MOM_growth,
 LAG(total_revenue,12) OVER(ORDER BY order_year,order_month) AS YOY_growth
 FROM actual_vs_target
-
-
-
-
-
-
-
-
 
