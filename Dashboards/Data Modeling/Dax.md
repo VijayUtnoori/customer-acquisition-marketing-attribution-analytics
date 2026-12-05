@@ -1,4 +1,4 @@
-## summary Dashboard Measures
+## Summary Dashboard Measures
 
 | Measure Name | DAX Formula |
 | :--- | :--- |
