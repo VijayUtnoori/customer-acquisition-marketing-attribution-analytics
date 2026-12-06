@@ -15,7 +15,7 @@ In this project, I analyzed multi-year B2B sales, marketing campaigns, inventory
 
 ## 2. Data Model
 
-> **Data Model Note:** While I learned the foundational star-schema modeling structure from a guided Data with Baraa session, I built the entire data model from scratch on my own—and independently designed the business problem statement, performed the exploratory data analysis (EDA), wrote all SQL analytical queries, and architected the two-page Power BI dashboard layout and DAX measures.
+> **Data Model Note:** While I learned the foundational star-schema modeling structure from a guided Data with Baraa session and practiced alongside his tutorials using the provided datasets, I built the rest of the project independently—defining my own business problem statement, running exploratory data analysis (EDA) and SQL queries, and designing the entire two-page Power BI dashboard layout and DAX measures.
 
 ---
 
