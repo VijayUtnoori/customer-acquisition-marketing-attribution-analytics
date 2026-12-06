@@ -59,7 +59,7 @@ In this project, I analyzed multi-year B2B sales, marketing campaigns, inventory
 
 ## 6. Repository Folder Structure
 
-```text
+
 ├── Dashboards/Data Modeling/   # Power BI (.pbix) dashboard file, DAX measures (.md), and data model schema
 ├── Dataset/                    # Raw and cleaned B2B sales, campaign, product, customer, and inventory datasets
 ├── Docs/                       # Documentation including Cleaning_Process.md, business assumptions, and rules
@@ -82,11 +82,11 @@ In this project, I analyzed multi-year B2B sales, marketing campaigns, inventory
 
 ## 8. Contact & Feedback
 
-**Utnoori Vijay Santhosh**  
-Aspiring Data Analyst | Excel • SQL • Power BI  
+**Vijay Utnoori**  
+Aspiring Data Analyst | Excel - SQL - Power BI -Python -ML
 * **Location:** Hyderabad, Telangana, India  
-* **LinkedIn:** [Add Your LinkedIn Profile Link]  
-* **GitHub:** [Add Your GitHub Profile Link]  
-* **Email:** [Add Your Email Address]  
+* **LinkedIn:** [https://www.linkedin.com/in/vijay-utnoori/]  
+* **GitHub:** [https://github.com/VijayUtnoori/customer-acquisition-marketing-attribution-analytics]  
+* **Email:** [vijayutnoori2007@gmail.com]  
 
 > **Feedback Welcome:** I am always looking to improve my data modeling, SQL optimization, and dashboard storytelling. If you spot any area where this analysis or dashboard design could be stronger, please feel free to open an issue or reach out directly!
