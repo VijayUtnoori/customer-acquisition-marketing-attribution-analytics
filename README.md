@@ -59,6 +59,7 @@ In this project, I analyzed multi-year B2B sales, marketing campaigns, inventory
 
 ## 6. Repository Folder Structure
 
+'``text
 
 ├── Dashboards/Data Modeling/   # Power BI (.pbix) dashboard file, DAX measures (.md), and data model schema
 ├── Dataset/                    # Raw and cleaned B2B sales, campaign, product, customer, and inventory datasets
@@ -68,8 +69,8 @@ In this project, I analyzed multi-year B2B sales, marketing campaigns, inventory
 ├── Problem Statement/          # Core business problem definition, 9 analytical questions, SQL scripts, and outputs
 ├── Sql_analysis/               # Standalone SQL analysis scripts and query result outputs
 └── README.md                   # Complete project overview, insights synthesis, and recommendations
-```[cite: 11]                 # Complete project overview, insights synthesis, and recommendations
 
+text'''
 ---
 
 ## 7. Tools & Technologies
