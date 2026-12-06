@@ -15,6 +15,9 @@ In this project, I analyzed multi-year B2B sales, marketing campaigns, inventory
 
 ## 2. Data Model
 
+<img width="1540" height="887" alt="image" src="https://github.com/user-attachments/assets/07d56090-2b56-4513-b9a9-d2d13f3a549c" />
+
+
 > **Data Model Note:** While I learned the foundational star-schema modeling structure from a guided Data with Baraa session and practiced alongside his tutorials using the provided datasets, I built the rest of the project independently—defining my own business problem statement, running exploratory data analysis (EDA) and SQL queries, and designing the entire two-page Power BI dashboard layout and DAX measures.
 
 ---
@@ -22,12 +25,18 @@ In this project, I analyzed multi-year B2B sales, marketing campaigns, inventory
 ## 3. Interactive Power BI Dashboard Overview
 
 ### Page 1: Sales Summary Report
-<!-- Optional: Add your Page 1 dashboard screenshot here -->
+
+<img width="1792" height="992" alt="image" src="https://github.com/user-attachments/assets/a50cc184-42c3-4a9f-9033-4401d51d27b4" />
+
+
 * **Multi-Year Account Retention & Profitability:** Across **$526.64K** in revenue and **$194.44K** in profit (**36.92%** margin), single-year repeat purchase rates (**51.67%** in 2025 and **48.33%** in 2026) surge to **78.33%** combined—proving that B2B buyers reorder across annual cycles rather than placing frequent intra-year orders.
 * **2026 Product & Regional Rebalancing:** Top revenue rotated from **Middle East ($83K)** and **Electronics (Phones 13.28%, Audio 12.60%)** in 2025 to **Europe ($75K, +15.89% share shift)**, **Apparel - Womens (9.26%, +1.66%)**, and **Home - Furniture (+16.10% Americas share shift)** in 2026.
 
 ### Page 2: Campaign Analysis
-<!-- Optional: Add your Page 2 dashboard screenshot here -->
+
+<img width="1800" height="955" alt="image" src="https://github.com/user-attachments/assets/59c27cc2-f0de-44cc-a0ba-2c7f2105b310" />
+
+
 * **Channel Cost Efficiency vs. Spend Concentration:** Across **$78.84K** total spend (**3.19%** CTR, **$0.35** CPC, **97.33%** budget utilization), **Back to School (Display)** delivered our best CTR (**4.19%**) at **$0.24 CPC**, whereas **Black Friday (Paid Search)** drove **$28,065.30** in spend at a steep **$1.84 CPC**.
 * **2026 Promotional Pivot:** Marketing spend shifted from heavy **Electronics ($30.5K promoted revenue)** in 2025 to **Beauty ($18.4K)** and **Apparel ($9.6K)** in 2026 via lower-CPC Social and Email campaigns (**$0.24** avg CPC), directly mirroring the category shifts seen on the Sales Summary page.
 
