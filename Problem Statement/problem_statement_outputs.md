@@ -7,7 +7,7 @@ Q1) Campaign Performance: Which marketing campaigns perform best and worst in te
 | 2026 | 3 | Spring Launch 2026 | 12143.87 | 53405 | 3.08 | 1735337 | 53845.13 | Best Campaign |
 | 2025 | 11 | Black Friday | 28065.30 | 15286 | 4.16 | 367355 | 15340.45 | Worst Campaign |
 
-**Note** Best and Worst campaign depends on efficiency_score and assumed that less spending but high impact 
+**Note** Best and Worst campaign depends on efficiency_score and assumed that Best campaign where less spending but high impact 
  
 **Key insights:**
 Spring Launch 2026 performed best overall with low spend and high clicks/impressions, while Black Friday had the highest CTR but ranked worst due to heavy spending.
