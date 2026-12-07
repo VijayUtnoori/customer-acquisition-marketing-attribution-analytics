@@ -34,7 +34,8 @@ In this project, I analyzed multi-year B2B sales, marketing campaigns, inventory
 
 ### Page 2: Campaign Analysis
 
-<img width="1800" height="955" alt="image" src="https://github.com/user-attachments/assets/59c27cc2-f0de-44cc-a0ba-2c7f2105b310" />
+<img width="1655" height="957" alt="image" src="https://github.com/user-attachments/assets/c939ec98-ba10-4094-97c9-33b8f933384c" />
+
 
 
 * **Channel Cost Efficiency vs. Spend Concentration:** Across **$78.84K** total spend (**3.19%** CTR, **$0.35** CPC, **97.33%** budget utilization), **Back to School (Display)** delivered our best CTR (**4.19%**) at **$0.24 CPC**, whereas **Black Friday (Paid Search)** drove **$28,065.30** in spend at a steep **$1.84 CPC**.
