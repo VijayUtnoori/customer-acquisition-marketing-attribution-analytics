@@ -26,7 +26,8 @@ In this project, I analyzed multi-year B2B sales, marketing campaigns, inventory
 
 ### Page 1: Sales Summary Report
 
-<img width="1792" height="992" alt="image" src="https://github.com/user-attachments/assets/a50cc184-42c3-4a9f-9033-4401d51d27b4" />
+<img width="1647" height="942" alt="image" src="https://github.com/user-attachments/assets/103f1748-5e99-49b2-8727-f24b0138966b" />
+
 
 
 * **Multi-Year Account Retention & Profitability:** Across **$526.64K** in revenue and **$194.44K** in profit (**36.92%** margin), single-year repeat purchase rates (**51.67%** in 2025 and **48.33%** in 2026) surge to **78.33%** combined—proving that B2B buyers reorder across annual cycles rather than placing frequent intra-year orders.
@@ -34,7 +35,8 @@ In this project, I analyzed multi-year B2B sales, marketing campaigns, inventory
 
 ### Page 2: Campaign Analysis
 
-<img width="1655" height="957" alt="image" src="https://github.com/user-attachments/assets/c939ec98-ba10-4094-97c9-33b8f933384c" />
+<img width="1642" height="952" alt="image" src="https://github.com/user-attachments/assets/3a838b99-6097-479e-9981-acfe943123b6" />
+
 
 
 
